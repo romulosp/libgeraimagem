@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="libgeraimagem" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/geraimagem" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="" />
+				<Option object_output="obj/Debug/" />
+				<Option type="2" />
+				<Option compiler="gcc" />
+				<Option createDefFile="1" />
+				<Compiler>
+					<Add option="-Wall" />
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/geraimagem" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="" />
+				<Option object_output="obj/Release/" />
+				<Option type="2" />
+				<Option compiler="gcc" />
+				<Option createDefFile="1" />
+				<Compiler>
+					<Add option="-Wall" />
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-DHAVE_CONFIG_H" />
+			<Add directory="D:/desenvolvimento/c/libgeraimagem/include" />
+			<Add directory="D:/desenvolvimento/c/libgeraimagem/include/qr" />
+		</Compiler>
+		<Unit filename="include/GeradorImagem.h" />
+		<Unit filename="include/qr/bitstream.h" />
+		<Unit filename="include/qr/mask.h" />
+		<Unit filename="include/qr/mmask.h" />
+		<Unit filename="include/qr/mqrspec.h" />
+		<Unit filename="include/qr/qrencode.h" />
+		<Unit filename="include/qr/qrinput.h" />
+		<Unit filename="include/qr/qrspec.h" />
+		<Unit filename="include/qr/rsecc.h" />
+		<Unit filename="include/qr/split.h" />
+		<Unit filename="include/stb_image_write.h" />
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/GeradorImagem.cpp" />
+		<Unit filename="src/qr/bitstream.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/qr/mask.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/qr/mmask.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/qr/mqrspec.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/qr/qrencode.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/qr/qrinput.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/qr/qrspec.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/qr/rsecc.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/qr/split.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

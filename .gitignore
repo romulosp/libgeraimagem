@@ -1,0 +1,32 @@
+# Bibliotecas externas
+asio/
+boost/
+websocketpp/
+
+# Arquivos compilados
+*.exe
+*.exe~
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Pastas de build
+.objs/
+bin/
+obj/
+Debug/
+Release/
+
+# Logs
+*.log
+
+# Code::Blocks
+*.depend
+*.layout
+
+# Arquivos temporários
+*.swp
+*.swo
+*~
